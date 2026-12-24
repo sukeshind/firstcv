@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "firstcv",
+  "compatibility_date": "2026-12-24",
+  "compatibility_flags": ["nodejs_compat"],
+  "main": "vinext/server/app-router-entry",
+  "assets": {
+    "not_found_handling": "none"
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "vars": {
+    "NEXT_PUBLIC_BACKEND_MODE": "mock",
+    "PAYMENTS_ENABLED": "false",
+    "NEXT_PUBLIC_PAYMENTS_ENABLED": "false"
+  }
+}

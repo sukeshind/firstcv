@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="FirstCV logo">
+  <defs>
+    <linearGradient id="fcv-bg" x1="16" y1="8" x2="112" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1E24" />
+      <stop offset="100%" stop-color="#0B0B0F" />
+    </linearGradient>
+    <linearGradient id="fcv-border" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#FF6A1A" stop-opacity="0.24" />
+    </linearGradient>
+    <linearGradient id="fcv-dot" x1="88" y1="24" x2="108" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFA23D" />
+      <stop offset="100%" stop-color="#FF5A1F" />
+    </linearGradient>
+    <filter id="fcv-glow" x="78" y="14" width="40" height="40" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="url(#fcv-bg)" stroke="url(#fcv-border)" stroke-width="2" />
+  <rect x="30" y="28" width="14" height="72" rx="7" fill="#FFFFFF" />
+  <rect x="30" y="28" width="52" height="14" rx="7" fill="#FFFFFF" />
+  <rect x="30" y="57" width="42" height="14" rx="7" fill="#FFFFFF" />
+  <circle cx="96" cy="35" r="9.5" fill="url(#fcv-dot)" filter="url(#fcv-glow)" />
+</svg>
